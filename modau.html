@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Giới thiệu Đoàn - Trường - Lớp</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(-45deg, #6dd5ed, #2193b0, #cc2b5e, #753a88);
+        background-size: 400% 400%;
+        animation: gradientMove 10s ease infinite;
+    }
+
+    @keyframes gradientMove {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    .header {
+        text-align: center;
+        padding: 40px 20px;
+        color: white;
+    }
+
+    .container {
+        width: 85%;
+        margin: auto;
+        margin-top: 20px;
+    }
+
+    .card {
+        background: white;
+        padding: 25px;
+        border-radius: 15px;
+        margin-bottom: 20px;
+        box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+        transition: 0.3s;
+        text-decoration: none;
+        color: black;
+        display: block;
+    }
+
+    .card:hover {
+        transform: translateY(-8px);
+        background: #f2f2f2;
+    }
+
+    .card h2 {
+        color: #2193b0;
+    }
+
+    .footer {
+        text-align: center;
+        padding: 20px;
+        color: white;
+        margin-top: 20px;
+        font-size: 14px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>🌟 Giới thiệu Đoàn - Trường - Lớp 🌟</h1>
+    <p>Nhấn vào từng mục để xem chi tiết</p>
+</div>
+
+<div class="container">
+
+    <a href="doan.html" class="card">
+        <h2>🚩 Giới thiệu về Đoàn</h2>
+        <p>Bấm để xem thông tin chi tiết về Đoàn Thanh niên.</p>
+    </a>
+
+    <a href="truong.html" class="card">
+        <h2>🏫 Giới thiệu về Trường</h2>
+        <p>Bấm để xem thông tin chi tiết về nhà trường.</p>
+    </a>
+
+    <a href="lop.html" class="card">
+        <h2>🎓 Giới thiệu về Lớp</h2>
+        <p>Bấm để xem thông tin chi tiết về lớp học.</p>
+    </a>
+
+</div>
+
+<div class="footer">
+    © 2026 - Website giới thiệu của lớp 10B1
+</div>
+
+</body>
+</html>

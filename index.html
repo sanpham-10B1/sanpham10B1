@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Cuộc thi sáng tạo số</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(-45deg,#12c2e9,#c471ed,#f64f59,#00c9ff);
+    background-size:400% 400%;
+    animation:bgMove 10s ease infinite;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Khung trắng */
+.container{
+    background:white;
+    padding:60px 70px;
+    border-radius:20px;
+    text-align:center;
+    position:relative;
+    box-shadow:0 0 25px rgba(0,0,0,0.2);
+}
+
+/* Viền lấp lánh */
+.container::before{
+    content:"";
+    position:absolute;
+    inset:-6px;
+    border-radius:25px;
+    background:linear-gradient(45deg,red,orange,yellow,green,cyan,blue,purple);
+    z-index:-1;
+    filter:blur(10px);
+    animation:borderGlow 5s linear infinite;
+}
+
+@keyframes borderGlow{
+    0%{filter:hue-rotate(0deg) blur(10px);}
+    100%{filter:hue-rotate(360deg) blur(10px);}
+}
+
+/* hiệu ứng lấp lánh */
+.sparkle{
+    position:absolute;
+    font-size:18px;
+    opacity:0.7;
+    animation:spark 2s infinite;
+}
+
+.s1{top:-10px;left:40px}
+.s2{top:-10px;right:40px}
+.s3{bottom:-10px;left:80px}
+.s4{bottom:-10px;right:80px}
+
+@keyframes spark{
+    0%{opacity:0.2;transform:scale(0.8)}
+    50%{opacity:1;transform:scale(1.2)}
+    100%{opacity:0.2;transform:scale(0.8)}
+}
+
+/* icon học tập */
+.icon{
+    position:absolute;
+    font-size:26px;
+    opacity:0.25;
+    animation:float 6s ease-in-out infinite;
+}
+
+.i1{top:20px;left:30px}
+.i2{top:30px;right:40px}
+.i3{top:120px;left:10px}
+.i4{top:150px;right:20px}
+.i5{bottom:40px;left:30px}
+.i6{bottom:30px;right:30px}
+.i7{bottom:100px;left:10px}
+.i8{bottom:110px;right:10px}
+
+@keyframes float{
+    0%{transform:translateY(0)}
+    50%{transform:translateY(-12px)}
+    100%{transform:translateY(0)}
+}
+
+h1{
+    font-size:38px;
+    margin-bottom:20px;
+}
+
+.title{
+    font-size:30px;
+    font-weight:bold;
+    color:#f1c40f;
+}
+
+.product{
+    margin-top:20px;
+    font-size:22px;
+    color:#333;
+}
+
+/* START button */
+.start{
+    margin-top:40px;
+}
+
+.start a{
+    text-decoration:none;
+    font-size:22px;
+    font-weight:bold;
+    padding:15px 45px;
+    border-radius:40px;
+    background:#2ecc71;
+    color:white;
+    box-shadow:0 0 15px #2ecc71;
+    transition:0.3s;
+}
+
+/* hover START */
+.start a:hover{
+    transform:scale(1.25);
+    animation:rainbow 1s linear infinite;
+    box-shadow:0 0 30px #2ecc71,0 0 50px #2ecc71;
+}
+
+@keyframes rainbow{
+    0%{color:red}
+    20%{color:orange}
+    40%{color:green}
+    60%{color:blue}
+    80%{color:purple}
+    100%{color:red}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- sparkle -->
+<div class="sparkle s1">✨</div>
+<div class="sparkle s2">✨</div>
+<div class="sparkle s3">✨</div>
+<div class="sparkle s4">✨</div>
+
+<!-- icon học tập -->
+<div class="icon i1">📚</div>
+<div class="icon i2">🎓</div>
+<div class="icon i3">✏️</div>
+<div class="icon i4">📖</div>
+<div class="icon i5">🧠</div>
+<div class="icon i6">📐</div>
+<div class="icon i7">🧪</div>
+<div class="icon i8">💡</div>
+
+<h1>CUỘC THI</h1>
+
+<div class="title">
+“HỌC SINH YÊN ĐỊNH 2 SÁNG TẠO SỐ NĂM 2026”
+</div>
+
+<div class="product">
+Sản phẩm 10B1
+</div>
+
+<div class="start">
+<a href="modau.html">START!</a>
+</div>
+
+</div>
+
+</body>
+</html>
